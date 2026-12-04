@@ -11,7 +11,7 @@ data:
     <html lang="fr">
       <head><meta charset="utf-8"><title>Mon site sur Kubernetes</title></head>
       <body>
-        <h1>Bienvenue sur mon site</h1>
+        <h1>Bienvenue sur le site de Samuel Sitbon</h1>
         <!-- TODO : personnalisez la page (votre nom, votre groupe...) -->
         <p>Servi par Kubernetes.</p>
       </body>
